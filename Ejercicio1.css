@@ -1,0 +1,22 @@
+/* El párrafo que tenga simultáneamente las clases texto y destacado.*/
+p {
+    color: blue;
+}
+
+.mensaje {
+    color: green;
+}
+
+p.destacado {
+    color: orange;
+}
+
+#principal p {
+    color: red;
+}
+
+.mensaje.destacado {
+    color: purple;
+}
+
+
